@@ -79,6 +79,7 @@ GET /api/orders : Riwayat tiket milik user login.
 
 ## 📸 Dokumentasi Hasil
 
+![ERD](screenshots/ERD.png)
 ![Register Success](screenshots/1_register.png)
 ![Login Success](screenshots/2_login.png)
 ![Order Process](screenshots/3_order.png)
