@@ -67,10 +67,6 @@ GET /api/trips?origin_id=1&destination_id=2 : Cari jadwal bus.
 
 POST /api/locations : Tambah kota baru (Auth required).
 
-PUT /api/locations/{id} : Update kota (Auth required).
-
-DELETE /api/locations/{id} : Hapus kota (Auth required).
-
 ## 🎟️ Pemesanan (Private - Auth Required)
 
 POST /api/orders : Pesan tiket bus.
